@@ -1,50 +1,149 @@
+
+/*
+  Sudu v2. The mamak table: green plastic chairs, a laminated menu board,
+  milky teh, steel spoons. Condensed signboard type for names and numbers.
+*/
 :root {
-  --bg: #fbf6ee;
-  --ink: #2a1a0e;
-  --muted: #6e5a48;
-  --tea: #7a3b12;
-  --tea-light: #e8c9a6;
-  --line: #e7dccd;
+  --laminate: #eef3ef;
+  --board: #ffffff;
+  --chair: #0a6b4b;
+  --chair-deep: #064a34;
+  --ink: #142019;
+  --muted: #4d5c54;
+  --teh: #c98f5c;
+  --teh-light: #ecd3b7;
+  --steel: #8d9a94;
+  --can: #c41f2e;
+  --rule: #cfdcd4;
+  --display: "Big Shoulders Display", "Arial Narrow", sans-serif;
+  --body: "Atkinson Hyperlegible", system-ui, sans-serif;
 }
 
 * { box-sizing: border-box; }
 
-body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--ink);
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  line-height: 1.5;
+html, body { margin: 0; background: var(--laminate); color: var(--ink); }
+body { font-family: var(--body); font-size: 1.0625rem; line-height: 1.5; }
+
+:focus-visible { outline: 3px solid var(--can); outline-offset: 2px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.sudu { max-width: 30rem; margin: 0 auto; padding: 0 1.1rem 2.5rem; min-height: 100vh; }
+
+/* masthead: a green signboard strip */
+.masthead {
+  display: flex; align-items: center; justify-content: space-between;
+  margin: 0 -1.1rem 1.4rem; padding: 0.6rem 1.1rem;
+  background: var(--chair); color: var(--board);
 }
+.wordmark {
+  font-family: var(--display); font-weight: 900; font-size: 2rem; line-height: 1;
+  letter-spacing: 0.01em; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: none;
+}
+.test-badge { font-size: 0.85rem; background: var(--can); color: #fff; padding: 0.15rem 0.6rem; border-radius: 0.3rem; }
 
-main { max-width: 34rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+.headline {
+  font-family: var(--display); font-weight: 900; font-size: clamp(2.3rem, 9vw, 3rem);
+  line-height: 0.98; margin: 0 0 0.6rem; letter-spacing: -0.005em;
+}
+.subhead { font-family: var(--display); font-weight: 700; font-size: 1.7rem; line-height: 1.05; margin: 0 0 0.6rem; }
+.lede { color: var(--muted); margin: 0 0 1.2rem; max-width: 36ch; }
+.lede strong { color: var(--ink); }
 
-.kicker { margin: 0; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--tea); font-size: 0.85rem; }
-h1 { font-size: 1.6rem; line-height: 1.2; margin: 0.25rem 0 0.5rem; }
-.lede { color: var(--muted); margin: 0 0 1.25rem; }
+/* menu: the laminated board. Rows, not cards. */
+.menu {
+  list-style: none; margin: 0; padding: 0.3rem 0.9rem; background: var(--board);
+  border: 2px solid var(--chair); border-radius: 0.5rem;
+}
+.menu li + li { border-top: 1px dashed var(--rule); }
+.menu-item {
+  display: flex; flex-direction: column; align-items: flex-start; width: 100%;
+  padding: 0.7rem 0; background: none; border: 0; text-align: left; cursor: pointer; color: inherit; font: inherit;
+}
+.menu-name { font-family: var(--display); font-weight: 700; font-size: 1.6rem; line-height: 1.05; color: var(--chair-deep); }
+.menu-desc { font-size: 0.92rem; color: var(--muted); }
+.menu-item:hover .menu-name, .menu-item:focus-visible .menu-name { color: var(--can); }
 
-.drinks { list-style: none; padding: 0; margin: 0; }
-.drink { border-top: 1px solid var(--line); padding: 0.9rem 0; }
-.row { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
-h2 { font-size: 1.1rem; margin: 0; }
-.desc { margin: 0; color: var(--muted); font-size: 0.9rem; }
-.amount { margin: 0; font-weight: 700; white-space: nowrap; color: var(--tea); }
+/* guess */
+.back { background: none; border: 0; padding: 0; margin: 0 0 0.8rem; color: var(--chair); font: inherit; font-size: 0.95rem; text-decoration: underline; cursor: pointer; }
+.guess-row { display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; align-items: end; margin: 0.4rem 0 0.8rem; }
+.dial { display: flex; flex-direction: column; align-items: flex-start; }
+.dial-number { font-family: var(--display); font-weight: 900; font-size: 6.5rem; line-height: 0.85; color: var(--chair-deep); font-variant-numeric: tabular-nums; }
+.dial-unit { font-size: 1rem; color: var(--muted); margin-bottom: 0.8rem; }
+.steppers { display: flex; gap: 0.5rem; }
+.steppers button {
+  width: 3.2rem; height: 3.2rem; border-radius: 50%; border: 2px solid var(--chair); background: var(--board);
+  font-size: 1.6rem; line-height: 1; color: var(--chair-deep); cursor: pointer;
+}
+.steppers button:disabled { opacity: 0.35; cursor: default; }
+.slider { width: 100%; accent-color: var(--chair); margin: 0.2rem 0 1.2rem; height: 2rem; }
 
-.spoons { display: flex; flex-wrap: wrap; gap: 0.15rem; margin: 0.4rem 0; font-size: 1.15rem; line-height: 1; }
-.spoon.sure { color: var(--tea); }
-.spoon.maybe { color: var(--tea-light); }
-.none { display: inline-block; margin: 0.4rem 0; color: #2f6b3a; font-weight: 600; font-size: 0.9rem; }
+.cta {
+  display: inline-block; width: 100%; padding: 0.9rem 1rem; border: 0; border-radius: 0.5rem;
+  background: var(--can); color: #fff; font-family: var(--display); font-weight: 900; font-size: 1.6rem; letter-spacing: 0.01em; cursor: pointer;
+}
+.cta:disabled { background: var(--steel); cursor: default; }
+.cta-quiet { background: transparent; color: var(--chair-deep); border: 2px solid var(--chair); margin-top: 1.4rem; }
 
-details { font-size: 0.9rem; }
-summary { cursor: pointer; color: var(--muted); }
-.note { margin: 0.4rem 0; font-style: italic; }
-.sources { padding-left: 1.1rem; margin: 0.4rem 0; }
-.sources li { margin-bottom: 0.25rem; }
-a { color: var(--tea); }
+/* glasses */
+.glass { margin: 0; display: flex; flex-direction: column; align-items: center; }
+.glass svg { width: 100%; max-width: 9rem; height: auto; display: block; }
+.glass-body { fill: rgba(255, 255, 255, 0.75); stroke: var(--steel); stroke-width: 2.5; }
+.glass-liquid { fill: var(--teh-light); }
+.glass-guess .glass-liquid { fill: #d9e7df; }
+.spoon-solid { fill: var(--steel); stroke: #6c7973; stroke-width: 1; }
+.glass-tea .spoon-solid { fill: #7d6a59; stroke: #5d4c3e; }
+.spoon-outline { fill: none; stroke: #7d6a59; stroke-width: 1.4; stroke-dasharray: 3 2.5; }
+.limit line { stroke: var(--can); stroke-width: 2.5; stroke-dasharray: 7 5; }
+.glass figcaption { display: flex; flex-direction: column; align-items: center; margin-top: 0.3rem; }
+.glass-label { font-size: 0.9rem; color: var(--muted); }
+.glass-caption { font-family: var(--display); font-weight: 900; font-size: 1.9rem; line-height: 1; }
 
-.kind { font-size: 0.75rem; padding: 0.05rem 0.4rem; border-radius: 999px; background: var(--line); color: var(--muted); white-space: nowrap; }
-.kind.label { background: #dfeadf; color: #2f6b3a; }
-.kind.government { background: #dde6f3; color: #2a4c7a; }
+.glasses { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 0.6rem 0 0.4rem; }
+.limit-note { font-size: 0.95rem; color: var(--muted); margin: 0.4rem 0 1.6rem; border-left: 4px solid var(--can); padding-left: 0.7rem; }
 
-footer { border-top: 1px solid var(--line); margin-top: 1rem; padding-top: 1rem; font-size: 0.9rem; color: var(--muted); }
-.small { font-size: 0.8rem; }
+/* say this instead: order slips */
+.say { background: var(--board); border: 2px solid var(--chair); border-radius: 0.5rem; padding: 1rem 1rem 0.6rem; }
+.phrases { list-style: none; margin: 0; padding: 0; }
+.phrase { padding: 0.55rem 0; }
+.phrase + .phrase { border-top: 1px dashed var(--rule); }
+.phrase-text { display: block; font-family: var(--display); font-weight: 900; font-size: 1.75rem; line-height: 1.05; color: var(--chair-deep); }
+.phrase-note { font-size: 0.92rem; color: var(--muted); }
+
+.week, .test-q { margin-top: 1rem; }
+.test-q { background: #fff4f4; border: 2px dashed var(--can); border-radius: 0.5rem; padding: 0.9rem 1rem; margin-top: 1.4rem; }
+.week-q { margin: 0 0 0.5rem; font-weight: 700; }
+.week-a { margin: 0.7rem 0 0.4rem; }
+.chips { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.chip {
+  min-width: 3.2rem; padding: 0.45rem 0.9rem; border-radius: 999px; border: 2px solid var(--chair);
+  background: var(--board); color: var(--chair-deep); font: inherit; font-weight: 700; cursor: pointer;
+}
+.chip[aria-pressed="true"] { background: var(--chair); color: #fff; }
+.test-links { display: flex; flex-direction: column; gap: 0.7rem; margin: 1rem 0 0; }
+.test-links a { color: var(--chair-deep); text-align: center; }
+
+/* sources */
+.sources { margin-top: 1.4rem; font-size: 0.95rem; }
+.sources summary { cursor: pointer; color: var(--chair-deep); font-weight: 700; }
+.sources ul { padding-left: 1.1rem; }
+.sources li { margin-bottom: 0.35rem; }
+.sources p { color: var(--muted); }
+a { color: var(--chair-deep); }
+.kind { font-size: 0.78rem; padding: 0.05rem 0.45rem; border-radius: 999px; background: var(--rule); color: var(--muted); white-space: nowrap; }
+.kind-label { background: #d6eadf; color: var(--chair-deep); }
+.kind-government { background: #dde6f3; color: #2a4c7a; }
+
+/* results */
+.stats { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; margin: 0 0 1.2rem; }
+.stats div { background: var(--board); border: 2px solid var(--chair); border-radius: 0.5rem; padding: 0.6rem 0.8rem; }
+.stats dt { font-size: 0.85rem; color: var(--muted); }
+.stats dd { margin: 0; font-family: var(--display); font-weight: 900; font-size: 2.2rem; line-height: 1; }
+.log { width: 100%; border-collapse: collapse; background: var(--board); font-size: 0.9rem; }
+.log th, .log td { text-align: left; padding: 0.35rem 0.4rem; border-bottom: 1px solid var(--rule); }
+
+.foot { margin-top: 2.2rem; padding-top: 0.9rem; border-top: 2px solid var(--rule); font-size: 0.88rem; color: var(--muted); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .glasses .glass-tea svg { animation: rise 600ms ease-out both; animation-delay: 150ms; }
+  @keyframes rise { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0 0 0 0); } }
+}

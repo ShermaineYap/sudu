@@ -1,0 +1,42 @@
+/* v1 styles, scoped so they don't leak into v2. Kept as shipped on 4 Dec for the iteration comparison. */
+.v1 {
+  --bg: #fbf6ee;
+  --ink: #2a1a0e;
+  --muted: #6e5a48;
+  --tea: #7a3b12;
+  --tea-light: #e8c9a6;
+  --line: #e7dccd;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+  max-width: 34rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+  min-height: 100vh;
+}
+.v1 * { box-sizing: border-box; }
+.v1 .kicker { margin: 0; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--tea); font-size: 0.85rem; }
+.v1 h1 { font-size: 1.6rem; line-height: 1.2; margin: 0.25rem 0 0.5rem; font-family: inherit; }
+.v1 .lede { color: var(--muted); margin: 0 0 1.25rem; }
+.v1 .drinks { list-style: none; padding: 0; margin: 0; }
+.v1 .drink { border-top: 1px solid var(--line); padding: 0.9rem 0; }
+.v1 .row { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+.v1 h2 { font-size: 1.1rem; margin: 0; font-family: inherit; }
+.v1 .desc { margin: 0; color: var(--muted); font-size: 0.9rem; }
+.v1 .amount { margin: 0; font-weight: 700; white-space: nowrap; color: var(--tea); }
+.v1 .spoons { display: flex; flex-wrap: wrap; gap: 0.15rem; margin: 0.4rem 0; font-size: 1.15rem; line-height: 1; }
+.v1 .spoon.sure { color: var(--tea); }
+.v1 .spoon.maybe { color: var(--tea-light); }
+.v1 .none { display: inline-block; margin: 0.4rem 0; color: #2f6b3a; font-weight: 600; font-size: 0.9rem; }
+.v1 details { font-size: 0.9rem; }
+.v1 summary { cursor: pointer; color: var(--muted); }
+.v1 .note { margin: 0.4rem 0; font-style: italic; }
+.v1 .sources { padding-left: 1.1rem; margin: 0.4rem 0; }
+.v1 .sources li { margin-bottom: 0.25rem; }
+.v1 a { color: var(--tea); }
+.v1 .kind { font-size: 0.75rem; padding: 0.05rem 0.4rem; border-radius: 999px; background: var(--line); color: var(--muted); white-space: nowrap; }
+.v1 .kind.label { background: #dfeadf; color: #2f6b3a; }
+.v1 .kind.government { background: #dde6f3; color: #2a4c7a; }
+.v1 footer { border-top: 1px solid var(--line); margin-top: 1rem; padding-top: 1rem; font-size: 0.9rem; color: var(--muted); }
+.v1 .small { font-size: 0.8rem; }

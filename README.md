@@ -8,6 +8,19 @@ Sudu ("spoon" in Malay) shows sourced sugar estimates for 15 everyday Malaysian 
 
 Made-to-order drinks are the one place a Malaysian sees no sugar number: no label, no sugar tax, and Nutri-Grade labelling reaches freshly prepared drinks only in a later phase. No published laboratory measurement of a freshly made mamak teh tarik could be found, so Sudu shows what is published, as a range, with every source linked.
 
+## How it works
+
+1. Pick your usual drink.
+2. Guess the teaspoons of sugar in one glass.
+3. See your guess next to the published range, against the daily limit (7.5 teaspoons).
+4. Get the lighter order to say next time, and the sugar it saves over a week where the dataset can show it.
+
+Version 1 (a plain sorted list) is kept at `/v1/` to show how the design changed.
+
+### Test mode
+
+Open `/?test` on one phone and hand it round. After each reveal, the tester answers "Would you order a lighter version next time?" and the guess is saved on that phone only (localStorage, no server, no personal data). `/results/` shows the summary (share who guessed too low, average gap, stated intent) and downloads a CSV.
+
 ## The dataset
 
 `data/drinks.json` is the open dataset. For each drink:
