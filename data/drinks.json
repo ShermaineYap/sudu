@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "title": "Sudu: sugar in common Malaysian mamak and kopitiam drinks",
+    "version": "0.1.0",
+    "compiled": "2026-12-04",
+    "gramsPerTeaspoon": 5,
+    "gramsPerTeaspoonSource": {
+      "label": "Jabatan Kesihatan Negeri Perak, sugar fact sheet (\"1 sudu teh gula = 5 g gula\")",
+      "url": "https://jknperak.moh.gov.my/hsr/v2/images/artikel/BUKU%20FACT%20SHEET%20GULA.pdf"
+    },
+    "caveat": "No published laboratory measurement of sugar in a freshly made mamak drink was found. Figures are media estimates and nutrition labels from comparable Singapore kopitiam drinks. Each drink is shown as a range. Glass sizes and recipes vary by stall. Label figures are total sugar, which includes milk sugar (lactose) in milk drinks. Not medical advice.",
+    "inclusionRule": "A drink is included only if at least two independent sources give a figure for it."
+  },
+  "drinks": [
+    {
+      "id": "teh-tarik",
+      "name": "Teh tarik",
+      "description": "Pulled tea with condensed milk",
+      "gramsLow": 20,
+      "gramsHigh": 30,
+      "lighter": ["Teh tarik kurang manis", "Teh C kosong", "Teh O kosong"],
+      "sources": [
+        { "label": "Homage Malaysia", "url": "https://www.homage.com.my/resources/sugar-in-malaysian-drinks/", "value": "26 g per typical glass", "kind": "media-estimate" },
+        { "label": "AIA Malaysia, Rethink Healthy", "url": "https://www.aia.com.my/en/rethink-healthy/order-kurang-manis-for-your-drink.html", "value": "up to 26 g per glass", "kind": "media-estimate" },
+        { "label": "Toast Box (Singapore) nutrition panel, Teh 10oz", "url": "https://toastbox.com.sg/wp-content/uploads/2023/12/Toast-Box-NIP-Dec-2023.pdf", "value": "20.6 g total sugar per 266 ml", "kind": "label" },
+        { "label": "personaltraining.com.my blog", "url": "https://personaltraining.com.my/blog/teh-tarik-sugar-content-guide/", "value": "30 g per glass", "kind": "media-estimate" }
+      ]
+    },
+    {
+      "id": "teh-ais",
+      "name": "Teh ais",
+      "description": "Iced tea with condensed milk",
+      "gramsLow": 15,
+      "gramsHigh": 35,
+      "note": "Wide range: the Singapore label is for a small 180 ml cup; Malaysian glasses are often larger.",
+      "lighter": ["Teh ais kurang manis", "Teh O ais kosong"],
+      "sources": [
+        { "label": "Toast Box (Singapore) nutrition panel, Teh (Cold)", "url": "https://toastbox.com.sg/wp-content/uploads/2023/12/Toast-Box-NIP-Dec-2023.pdf", "value": "15.2 g total sugar per 180 ml", "kind": "label" },
+        { "label": "personaltraining.com.my blog", "url": "https://personaltraining.com.my/blog/teh-tarik-sugar-content-guide/", "value": "35 g per glass", "kind": "media-estimate" },
+        { "label": "personaltraining.pages.dev blog", "url": "https://personaltraining.pages.dev/blog/sugar-content-malaysian-drinks", "value": "25 to 30 g per glass", "kind": "media-estimate" }
+      ]
+    },
+    {
+      "id": "teh-o",
+      "name": "Teh O",
+      "description": "Black tea with sugar",
+      "gramsLow": 15,
+      "gramsHigh": 20,
+      "lighter": ["Teh O kurang manis", "Teh O kosong"],
+      "sources": [
+        { "label": "Toast Box (Singapore) nutrition panel, Teh O 10oz", "url": "https://toastbox.com.sg/wp-content/uploads/2023/12/Toast-Box-NIP-Dec-2023.pdf", "value": "20.0 g per 263 ml", "kind": "label" },
+        { "label": "personaltraining.pages.dev blog", "url": "https://personaltraining.pages.dev/blog/sugar-content-malaysian-drinks", "value": "15 to 20 g (Teh O manis)", "kind": "media-estimate" }
+      ]
+    },
+    {
+      "id": "teh-c",
+      "name": "Teh C",
+      "description": "Tea with evaporated milk and sugar",
+      "gramsLow": 14,
+      "gramsHigh": 20,
+      "lighter": ["Teh C kosong", "Teh C kurang manis"],
+      "sources": [
+        { "label": "Toast Box (Singapore) nutrition panel, Teh C 10oz", "url": "https://toastbox.com.sg/wp-content/uploads/2023/12/Toast-Box-NIP-Dec-2023.pdf", "value": "20.4 g total sugar per 270 ml", "kind": "label" },
+        { "label": "GetDoc", "url": "https://www.getdoc.com/?p=2622", "value": "2.8 teaspoons", "kind": "media-estimate" }
+      ]
+    },
+    {
+      "id": "kopi",
+      "name": "Kopi",
+      "description": "Local coffee with condensed milk",
+      "gramsLow": 18,
+      "gramsHigh": 24,
+      "lighter": ["Kopi kurang manis", "Kopi O kosong"],
+      "sources": [
+        { "label": "Homage Malaysia", "url": "https://www.homage.com.my/resources/sugar-in-malaysian-drinks/", "value": "up to 24 g per cup", "kind": "media-estimate" },
+        { "label": "Toast Box (Singapore) nutrition panel, Kopi 10oz", "url": "https://toastbox.com.sg/wp-content/uploads/2023/12/Toast-Box-NIP-Dec-2023.pdf", "value": "22.6 g total sugar per 267 ml", "kind": "label" },
+        { "label": "HealthHub Singapore", "url": "https://www.healthhub.sg/live-healthy/say-siu-dai-instead", "value": "4 teaspoons", "kind": "government" },
+        { "label": "GetDoc", "url": "https://www.getdoc.com/?p=2622", "value": "3.6 teaspoons", "kind": "media-estimate" }
+      ]
+    },
+    {
+      "id": "kopi-o",
+      "name": "Kopi O",
+      "description": "Black coffee with sugar",
+      "gramsLow": 15,
+      "gramsHigh": 21,
+      "lighter": ["Kopi O kurang manis", "Kopi O kosong"],
+      "sources": [
+        { "label": "Homage Malaysia", "url": "https://www.homage.com.my/resources/sugar-in-malaysian-drinks/", "value": "15 to 20 g", "kind": "media-estimate" },
+        { "label": "Toast Box (Singapore) nutrition panel, Kopi O 10oz", "url": "https://toastbox.com.sg/wp-content/uploads/2023/12/Toast-Box-NIP-Dec-2023.pdf", "value": "20.8 g per 263 ml", "kind": "label" }
+      ]
+    },
+    {
+      "id": "kopi-c",
+      "name": "Kopi C",
+      "description": "Coffee with evaporated milk and sugar",
+      "gramsLow": 14,
+      "gramsHigh": 28,
+      "lighter": ["Kopi C kosong", "Kopi C kurang manis"],
+      "sources": [
+        { "label": "Homage Malaysia", "url": "https://www.homage.com.my/resources/sugar-in-malaysian-drinks/", "value": "22 to 28 g", "kind": "media-estimate" },
+        { "label": "Toast Box (Singapore) nutrition panel, Kopi C 10oz", "url": "https://toastbox.com.sg/wp-content/uploads/2023/12/Toast-Box-NIP-Dec-2023.pdf", "value": "24.2 g total sugar per 270 ml", "kind": "label" },
+        { "label": "GetDoc", "url": "https://www.getdoc.com/?p=2622", "value": "2.8 teaspoons", "kind": "media-estimate" }
+      ]
+    },
+    {
+      "id": "milo",
+      "name": "Milo (ais or panas)",
+      "description": "Malted chocolate drink, usually with condensed milk",
+      "gramsLow": 25,
+      "gramsHigh": 32,
+      "lighter": ["Milo kurang manis", "Milo kosong"],
+      "sources": [
+        { "label": "Toast Box (Singapore) nutrition panel, Milo 10oz and Milo (Cold)", "url": "https://toastbox.com.sg/wp-content/uploads/2023/12/Toast-Box-NIP-Dec-2023.pdf", "value": "26.3 g per 267 ml hot; 25.5 g per 190 ml cold", "kind": "label" },
+        { "label": "Homage Malaysia", "url": "https://www.homage.com.my/resources/sugar-in-malaysian-drinks/", "value": "about 32 g with condensed milk (estimated)", "kind": "media-estimate" },
+        { "label": "personaltraining.pages.dev blog", "url": "https://personaltraining.pages.dev/blog/sugar-content-malaysian-drinks", "value": "25 to 30 g (Milo panas)", "kind": "media-estimate" }
+      ]
+    },
+    {
+      "id": "milo-dinosaur",
+      "name": "Milo Dinosaur",
+      "description": "Iced Milo topped with a mound of Milo powder",
+      "gramsLow": 33,
+      "gramsHigh": 46,
+      "lighter": ["Milo ais kurang manis (skip the powder on top)"],
+      "sources": [
+        { "label": "Toast Box (Singapore) nutrition panel, Milo Dinosaur (Cold)", "url": "https://toastbox.com.sg/wp-content/uploads/2023/12/Toast-Box-NIP-Dec-2023.pdf", "value": "33.5 g per 210 ml", "kind": "label" },
+        { "label": "GetDoc", "url": "https://www.getdoc.com/?p=2622", "value": "9.2 teaspoons", "kind": "media-estimate" },
+        { "label": "personaltraining.pages.dev blog", "url": "https://personaltraining.pages.dev/blog/sugar-content-malaysian-drinks", "value": "35 to 45 g", "kind": "media-estimate" }
+      ]
+    },
+    {
+      "id": "sirap-bandung",
+      "name": "Sirap bandung",
+      "description": "Rose syrup with milk",
+      "gramsLow": 30,
+      "gramsHigh": 40,
+      "lighter": ["Sirap bandung kurang manis", "Air suam"],
+      "sources": [
+        { "label": "Homage Malaysia", "url": "https://www.homage.com.my/resources/sugar-in-malaysian-drinks/", "value": "up to 32 g per glass", "kind": "media-estimate" },
+        { "label": "personaltraining.pages.dev blog", "url": "https://personaltraining.pages.dev/blog/sugar-content-malaysian-drinks", "value": "30 to 40 g", "kind": "media-estimate" }
+      ]
+    },
+    {
+      "id": "barley",
+      "name": "Barley ais",
+      "description": "Sweetened barley water",
+      "gramsLow": 14,
+      "gramsHigh": 18,
+      "lighter": ["Barley kurang manis", "Barley kosong"],
+      "sources": [
+        { "label": "Toast Box (Singapore) nutrition panel, Homemade Barley (Cold)", "url": "https://toastbox.com.sg/wp-content/uploads/2023/12/Toast-Box-NIP-Dec-2023.pdf", "value": "18.3 g per 200 ml", "kind": "label" },
+        { "label": "GetDoc", "url": "https://www.getdoc.com/?p=2622", "value": "2.8 teaspoons", "kind": "media-estimate" }
+      ]
+    },
+    {
+      "id": "horlicks",
+      "name": "Horlicks",
+      "description": "Malted milk drink",
+      "gramsLow": 11,
+      "gramsHigh": 28,
+      "note": "Wide range: sources disagree, likely because of how much condensed milk is added.",
+      "lighter": ["Horlicks kurang manis", "Horlicks kosong"],
+      "sources": [
+        { "label": "Homage Malaysia", "url": "https://www.homage.com.my/resources/sugar-in-malaysian-drinks/", "value": "up to 27.5 g per glass", "kind": "media-estimate" },
+        { "label": "GetDoc", "url": "https://www.getdoc.com/?p=2622", "value": "2.2 teaspoons", "kind": "media-estimate" }
+      ]
+    },
+    {
+      "id": "soya-cincau",
+      "name": "Soya cincau",
+      "description": "Soy milk with grass jelly",
+      "gramsLow": 24,
+      "gramsHigh": 25,
+      "lighter": ["Soya kurang manis", "Soya kosong"],
+      "sources": [
+        { "label": "Homage Malaysia", "url": "https://www.homage.com.my/resources/sugar-in-malaysian-drinks/", "value": "up to 24 g", "kind": "media-estimate" },
+        { "label": "Toast Box (Singapore) nutrition panel, SP Grass Jelly Soy Milk", "url": "https://toastbox.com.sg/wp-content/uploads/2023/12/Toast-Box-NIP-Dec-2023.pdf", "value": "24.8 g per 380 ml", "kind": "label" }
+      ]
+    },
+    {
+      "id": "teh-o-kosong",
+      "name": "Teh O kosong",
+      "description": "Black tea, no sugar",
+      "gramsLow": 0,
+      "gramsHigh": 0,
+      "lighter": [],
+      "sources": [
+        { "label": "HealthHub Singapore", "url": "https://www.healthhub.sg/live-healthy/say-siu-dai-instead", "value": "0 teaspoons", "kind": "government" },
+        { "label": "personaltraining.com.my blog", "url": "https://personaltraining.com.my/blog/teh-tarik-sugar-content-guide/", "value": "0 g", "kind": "media-estimate" }
+      ]
+    },
+    {
+      "id": "kopi-o-kosong",
+      "name": "Kopi O kosong",
+      "description": "Black coffee, no sugar",
+      "gramsLow": 0,
+      "gramsHigh": 0,
+      "lighter": [],
+      "sources": [
+        { "label": "HealthHub Singapore", "url": "https://www.healthhub.sg/live-healthy/say-siu-dai-instead", "value": "0 teaspoons", "kind": "government" },
+        { "label": "personaltraining.pages.dev blog", "url": "https://personaltraining.pages.dev/blog/sugar-content-malaysian-drinks", "value": "0 g", "kind": "media-estimate" }
+      ]
+    }
+  ]
+}
