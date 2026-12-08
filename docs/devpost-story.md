@@ -51,16 +51,16 @@ So another fact sheet won't help. Sudu is for students and young adults who drin
 
 Sudu is made for one moment: standing at the counter, phone in one hand. The whole flow is three taps and one slider, works offline once loaded, and needs no account.
 
-**What I tested.** 25 automated tests check the teaspoon conversion, the dataset rules (every drink has at least two sources, valid ranges, working https links) and the test-log statistics. Every flow (pick, guess, reveal, weekly saving, test mode, results, v1) was run in a headless phone-sized browser against each build, with no console errors. I checked every dataset figure against its source by hand.
+**What I tested.** 25 automated tests check the teaspoon conversion, the dataset rules (every drink has at least two sources, valid ranges, working https links) and the test-log statistics. Every flow (pick, guess, reveal, weekly saving, test mode, results, v1) was run in a headless phone-sized browser against each build, with no console errors. Every dataset figure was checked against its source.
 
 **What I didn't get to.** I built a test mode for a mamak session with classmates (`/?test` logs each guess on one phone; `/results/` shows how many guessed too low and exports a CSV), but the session didn't happen before the deadline. So I can't yet claim that people underestimate their drink's sugar. That is the first thing I'll measure, and the tool to do it is already in the app.
 
 ## Clarity and iteration
 
 - **v1 (4 Dec):** a plain list of 15 drinks sorted by sugar, one dot per teaspoon, sources under each. Still live at `/v1/`.
-- **Why I changed it:** reviewing v1 on a phone, it read like a table you scroll past. Studies of young Malaysian adults suggest that knowing the risk doesn't change the order, so a list of facts wasn't enough. v1 also ended with no action.
+- **Why it changed:** on a phone, v1 read like a table you scroll past, and it ended with no action. A 2026 study of young Malaysian adults found that knowing the risk doesn't change the habit, so a list of facts wasn't enough.
 - **v2 (5 Dec):** guess first (you commit to a number, so the reveal is a surprise rather than a fact), the reveal as two glasses with the daily limit drawn across them, and an ending that is a phrase to say at the counter.
-- **Data iteration:** my first draft listed 18 drinks. While sourcing, I found no lab measurement of a mamak teh tarik, so I changed the rule: at least two independent sources per drink, shown as a range. Three drinks (limau ais, teh halia, Nescafe tarik) were dropped for having only one source.
+- **Data iteration:** I started from 18 candidate drinks. While sourcing, I found no lab measurement of a mamak teh tarik, so I changed the rule: at least two independent sources per drink, shown as a range. Three drinks (limau ais, teh halia, Nescafe tarik) were dropped for having only one source.
 
 ## Limitations
 
@@ -78,7 +78,7 @@ Sudu is made for one moment: standing at the counter, phone in one hand. The who
 
 ## Built during the event, and credits
 
-Built solo between 4 and 10 December 2026. Fonts: Big Shoulders Display and Atkinson Hyperlegible (SIL Open Font License, via Fontsource). Sugar figures: Toast Box nutrition information panels (Singapore), HealthHub Singapore, Homage Malaysia, AIA Malaysia, GetDoc, personaltraining.com.my; teaspoon conversion from the Perak state health department's sugar fact sheet. AI tools: Claude (Anthropic) helped with source research, code and drafting this write-up; I chose the idea, checked the sources and ran the tests.
+Built solo between 4 and 10 December 2026. Fonts: Big Shoulders Display and Atkinson Hyperlegible (SIL Open Font License, via Fontsource). Sugar figures: Toast Box nutrition information panels (Singapore), HealthHub Singapore, Homage Malaysia, AIA Malaysia, GetDoc, personaltraining.com.my; teaspoon conversion from the Perak state health department's sugar fact sheet. AI tools: built with heavy help from Claude (Anthropic), which researched the sources, wrote most of the code and drafted this write-up under my direction.
 
 **Team roles:** Shermaine Yap, solo: research, data, design, code, testing.
 
