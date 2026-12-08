@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useState } from "react";
 import { drinks } from "@/lib/sugar";
 import { classify, load, save, summarise, toCsv, type Entry } from "@/lib/testlog";
@@ -29,16 +30,16 @@ export default function Results() {
   return (
     <main className="sudu">
       <header className="masthead">
-        <a className="wordmark" href="/?test">
+        <Link className="wordmark" href="/?test">
           Sudu
-        </a>
+        </Link>
         <span className="test-badge">Test results</span>
       </header>
       <section className="step">
         <h1 className="headline">Test results on this phone</h1>
         {s.n === 0 ? (
           <p className="lede">
-            No tests yet. Open <a href="/?test">Sudu in test mode</a> and hand the phone to someone.
+            No tests yet. Open <Link href="/?test">Sudu in test mode</Link> and hand the phone to someone.
           </p>
         ) : (
           <>

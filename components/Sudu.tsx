@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { Glass } from "./Glass";
@@ -110,7 +111,7 @@ export function Sudu() {
           <a href="https://github.com/ShermaineYap/sudu" target="_blank" rel="noreferrer">
             Dataset and code
           </a>
-          . <a href="/v1/">See version 1</a>.
+          . <Link href="/v1/">See version 1</Link>.
         </p>
       </footer>
     </main>
@@ -295,7 +296,7 @@ function Reveal({
             <button className="cta" onClick={onRestart} disabled={!intent}>
               Next tester
             </button>
-            <a href="/results/">Results so far</a>
+            <Link href="/results/">Results so far</Link>
           </p>
         </div>
       )}

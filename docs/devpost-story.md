@@ -10,7 +10,7 @@ Fill the `[[...]]` links before submitting.
 
 **Built with (tags):** nextjs, typescript, react, vercel, vitest, open-data
 
-**Links:** live app [[Vercel URL]] · code and dataset https://github.com/ShermaineYap/sudu · video [[YouTube URL]]
+**Links:** live app https://shermaineyap.github.io/sudu/ · code and dataset https://github.com/ShermaineYap/sudu · video [[YouTube URL]]
 
 ---
 
@@ -41,7 +41,7 @@ So another fact sheet won't help. Sudu is for students and young adults who drin
 
 ## Execution
 
-- Next.js and TypeScript, static export on Vercel, no backend and no tracking.
+- Next.js and TypeScript, static export on GitHub Pages (deployed by GitHub Actions after the tests pass), no backend and no tracking.
 - The dataset is plain JSON in the repo (code MIT, data CC BY 4.0).
 - 25 unit tests cover teaspoon conversion, dataset rules (two sources minimum, valid ranges, https links) and the test-log statistics.
 - Every flow was tested in a headless phone-sized browser before each release.

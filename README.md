@@ -2,6 +2,8 @@
 
 **How many teaspoons of sugar are in your mamak drink?**
 
+**Live:** https://shermaineyap.github.io/sudu/
+
 Sudu ("spoon" in Malay) shows sourced sugar estimates for 15 everyday Malaysian mamak and kopitiam drinks, drawn as teaspoons. Built for the Peninsula Innovation Hackathon (December 2026).
 
 ## Why
